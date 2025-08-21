@@ -1,0 +1,2 @@
+.cards-page .page-head { display:flex; align-items:center; justify-content:space-between; gap: 16px; margin: 18px 0 8px; }
+.cards-page h1 { margin: 0; font-size: 24px; letter-spacing: .4px; }

@@ -1,0 +1,45 @@
+.prices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  justify-content: center; /* centra i prezzi sotto la card */
+}
+
+.price-group {
+  display: flex;
+  flex-direction: column; /* badge in colonna */
+  align-items: center;
+  gap: 4px;
+  background-color: rgba(255, 255, 255, 0.05); /* leggero sfondo */
+  padding: 6px 10px;
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.price-group:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.price-label {
+  font-weight: 600;
+  color: #f5f5f5;
+  font-size: 0.85rem;
+}
+
+.price-badge {
+  background-color: #292a3a;
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: 0.85rem;
+  color: #fff;
+  min-width: 50px;
+  text-align: center;
+  transition: background-color 0.2s;
+}
+
+.price-badge:hover {
+  background-color: #44445a;
+}

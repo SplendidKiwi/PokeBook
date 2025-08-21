@@ -1,0 +1,128 @@
+.card-wrapper {
+  display: inline-block;
+  margin: 5px;
+}
+
+.carditem {
+  background-color: #1e1e2f;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  overflow: hidden;
+  color: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  width: 230px;
+}
+
+.carditem:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.thumb {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.large-thumb {
+  height: 350px;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* mostra tutta l'immagine senza tagliarla */
+  background-color: #1e1e2f;
+}
+
+.badge.rarity {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  color: #000;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+
+.meta {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+  margin-bottom: 4px;
+  text-align: center;
+}
+
+.sub {
+  font-size: 0.75rem;
+  color: #ccc;
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+.prices span {
+  display: block;
+  font-size: 0.8rem;
+  margin-top: 2px;
+  text-align: center;
+}
+
+.btn.full {
+  margin-top: 6px;
+  font-size: 0.85rem;
+}
+
+.description {
+  font-family: 'Inter', sans-serif; /* font moderno e leggibile */
+  font-size: 0.8rem;                 /* leggermente più piccolo */
+  line-height: 1.5;                  /* maggiore leggibilità */
+  color: #e0e0e0;                    /* colore chiaro sullo sfondo scuro */
+  margin-top: 6px;
+  text-align: justify;               /* testo più elegante */
+  padding: 4px 0;
+  border-left: 3px solid #ffcb05;    /* piccolo dettaglio visivo */
+  padding-left: 8px;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  padding: 20px;
+  opacity: 0;
+  animation: fadeIn 0.3s forwards;
+}
+
+.overlay .carditem {
+  width: 400px;
+  transform: scale(0.8);
+  transition: transform 0.3s;
+}
+
+.overlay .carditem {
+  transform: scale(1);
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}

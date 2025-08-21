@@ -1,0 +1,3 @@
+.cardgrid { display:grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 700px){ .cardgrid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1024px){ .cardgrid { grid-template-columns: repeat(4, 1fr); } }
